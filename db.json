@@ -1,0 +1,196 @@
+{
+  "books": [
+    {
+      "id": "7f28",
+      "title": "aa",
+      "author": "sufiyan",
+      "genre": "aaa",
+      "publishedYear": 2004,
+      "status": "Issued"
+    },
+    {
+      "id": "3c52",
+      "title": "the love",
+      "author": "a man",
+      "genre": "fight",
+      "publishedYear": 4004,
+      "status": "Available"
+    },
+    {
+      "id": "1a92",
+      "title": "Shadows of Dawn",
+      "author": "Elena Wright",
+      "genre": "Fantasy",
+      "publishedYear": 2012,
+      "status": "Issued"
+    },
+    {
+      "id": "9d34",
+      "title": "Broken Chains",
+      "author": "Marcus Kane",
+      "genre": "Thriller",
+      "publishedYear": 2018,
+      "status": "Available"
+    },
+    {
+      "id": "5e81",
+      "title": "Whispers in the Dark",
+      "author": "Clara Stone",
+      "genre": "Mystery",
+      "publishedYear": 2009,
+      "status": "Issued"
+    },
+    {
+      "id": "8f03",
+      "title": "Rise of the Fallen",
+      "author": "James Carter",
+      "genre": "Action",
+      "publishedYear": 2021,
+      "status": "Available"
+    },
+    {
+      "id": "4a57",
+      "title": "The Lost Horizon",
+      "author": "Sophia Green",
+      "genre": "Adventure",
+      "publishedYear": 2015,
+      "status": "Issued"
+    },
+    {
+      "id": "2d89",
+      "title": "Storm of Silence",
+      "author": "Liam Scott",
+      "genre": "Drama",
+      "publishedYear": 2011,
+      "status": "Available"
+    },
+    {
+      "id": "6b22",
+      "title": "Winds of Change",
+      "author": "David Hale",
+      "genre": "History",
+      "publishedYear": 2001,
+      "status": "Available"
+    },
+    {
+      "id": "7c65",
+      "title": "The Golden Path",
+      "author": "Daniel Evans",
+      "genre": "Philosophy",
+      "publishedYear": 1999,
+      "status": "Available"
+    },
+    {
+      "id": "1b84",
+      "title": "Beyond the Stars",
+      "author": "Emily Johnson",
+      "genre": "Sci-Fi",
+      "publishedYear": 2020,
+      "status": "Issued"
+    },
+    {
+      "id": "5d73",
+      "title": "The Burning Sky",
+      "author": "Michael King",
+      "genre": "Fantasy",
+      "publishedYear": 2013,
+      "status": "Available"
+    },
+    {
+      "id": "2a46",
+      "title": "Fragments of Time",
+      "author": "Rachel Adams",
+      "genre": "Drama",
+      "publishedYear": 2007,
+      "status": "Issued"
+    },
+    {
+      "id": "9e54",
+      "title": "The Iron Will",
+      "author": "Victor Black",
+      "genre": "Biography",
+      "publishedYear": 2019,
+      "status": "Available"
+    },
+    {
+      "id": "4d38",
+      "title": "River of Dreams",
+      "author": "Sarah Lane",
+      "genre": "Romance",
+      "publishedYear": 2010,
+      "status": "Issued"
+    },
+    {
+      "id": "8b90",
+      "title": "The Silent Forest",
+      "author": "Chris Walker",
+      "genre": "Adventure",
+      "publishedYear": 2014,
+      "status": "Available"
+    },
+    {
+      "id": "0e29",
+      "title": "Ashes of Tomorrow",
+      "author": "Nora White",
+      "genre": "Sci-Fi",
+      "publishedYear": 2022,
+      "status": "Issued"
+    },
+    {
+      "id": "6f77",
+      "title": "The Hidden Truth",
+      "author": "Ethan Gray",
+      "genre": "Mystery",
+      "publishedYear": 2005,
+      "status": "Available"
+    },
+    {
+      "id": "3e14",
+      "title": "The Last Voyage",
+      "author": "Linda Roberts",
+      "genre": "Adventure",
+      "publishedYear": 2008,
+      "status": "Issued"
+    },
+    {
+      "id": "7a21",
+      "title": "Edge of Reality",
+      "author": "Tom Harris",
+      "genre": "Thriller",
+      "publishedYear": 2016,
+      "status": "Available"
+    },
+    {
+      "id": "1d63",
+      "title": "A Whispered Lie",
+      "author": "Amelia Moore",
+      "genre": "Crime",
+      "publishedYear": 2012,
+      "status": "Issued"
+    },
+    {
+      "id": "5f85",
+      "title": "Dancing Flames",
+      "author": "Oliver Reed",
+      "genre": "Poetry",
+      "publishedYear": 2003,
+      "status": "Available"
+    },
+    {
+      "id": "2c44",
+      "title": "The Long Winter",
+      "author": "Grace Mitchell",
+      "genre": "History",
+      "publishedYear": 1997,
+      "status": "Issued"
+    },
+    {
+      "title": "ook",
+      "author": "kesri william",
+      "genre": "Self-Help",
+      "publishedYear": 2004,
+      "status": "Issued",
+      "id": "48fb"
+    }
+  ]
+}
